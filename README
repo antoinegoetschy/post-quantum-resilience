@@ -1,0 +1,57 @@
+# Post-Quantum Resilience Strategies / Stratégies de Résilience Post-Quantique
+
+An operational framework and strategic blueprints for CISOs and cybersecurity leaders to navigate the quantum transition.
+*Un cadre opérationnel et des plans directeurs stratégiques pour les RSSI et dirigeants cyber afin de piloter la transition quantique.*
+
+---
+
+## 📄 Available Documents / Documents Disponibles
+
+The whitepaper is available in both English and French directly in this repository:
+
+*   **English Version:** [Post-Quantum Resilience Strategies (PDF)](./Post_Quantum_Resilience_Strategies_Governance_Hybridization_and_Strategic_Blueprints.pdf)
+*   **Version Française:** [Stratégies de Résilience Post-Quantique (PDF)](./main.pdf)
+
+---
+
+##  Executive Summary (English)
+
+The emergence of quantum computing poses an immediate threat to modern digital trust by making current asymmetric cryptographic standards (RSA, ECC) obsolete. Under the **"Harvest Now, Decrypt Later" (HNDL)** strategy, adversaries are already capturing encrypted traffic today to decrypt it tomorrow. Waiting for an operational quantum computer to act is a critical strategic error.
+
+This framework provides a risk engineering approach based on **Mosca's Theorem** ($X+Y>Z$) to address cryptographic debt and achieve systemic crypto-agility.
+
+### Key Pillars Covered:
+1.  **Data-Centric Prioritization:** Classifying assets based on their confidentiality lifespan ($Y$) to establish emergency migration paths.
+2.  **Strategic Blueprints:** 
+    *   *Scenario A (Cloud-Native):* Focus on full software PQC, service mesh hybridization, and continuous CI/CD integration (18-month migration).
+    *   *Scenario B (Industrial Systems & IoT):* Focus on stateful signatures (XMSS/LMS) for firmware, isolation via Quantum-Safe Gateways, and hardware roots of trust.
+    *   *Scenario C (High Security & Sovereignty):* Multi-layer defense combining Quantum Key Distribution (QKD), hybrid PKI, and quantum-hardened HSMs.
+3.  **Cryptographic Governance:** Setting up a Cryptography Center of Excellence (CCoE) to manage the Cryptographic Bill of Materials (CBOM) and track Key Risk Indicators (KRIs).
+4.  **AI-Driven Acceleration:** Leveraging Artificial Intelligence for automated landscape discovery and code refactoring, strictly adhering to the **Human-in-the-loop (HITL)** principle.
+
+---
+
+##  Résumé Exécutif (Français)
+
+L'émergence de l'informatique quantique menace de rendre obsolète la quasi-totalité de nos systèmes de sécurité actuels (RSA, ECC). Selon la stratégie **« Harvest Now, Decrypt Later » (HNDL)**, des adversaires enregistrent aujourd'hui nos flux chiffrés pour les déchiffrer demain. Attendre l'arrivée physique d'un ordinateur quantique opérationnel pour agir constitue une erreur stratégique majeure.
+
+Ce document propose une approche d'ingénierie du risque basée sur le **Théorème de Mosca** ($X+Y>Z$) pour résorber la dette cryptographique et déployer une crypto-agilité systémique.
+
+### Piliers Clés Traités :
+1.  **Priorisation par la donnée :** Segmentation fine des actifs selon leur durée de vie de confidentialité ($Y$) pour cibler les besoins d'hybridation immédiate.
+2.  **Plans Directeurs Adaptatifs :**
+    *   *Scénario A (Cloud-Native) :* Agilité logicielle via l'hybridation TLS en périphérie et mTLS par Service Mesh (migration en 18 mois).
+    *   *Scénario B (Systèmes Industriels & IoT) :* Rétrofit par signatures "avec état" (XMSS/LMS) pour les firmwares et isolation via passerelles Quantum-Safe.
+    *   *Scénario C (Haute Sécurité & Souveraineté) :* Défense en profondeur superposant la Distribution Quantique de Clés (QKD), la PKI hybride et des HSM durcis.
+3.  **Gouvernance Cryptographique :** Mise en place d'un Bureau de la Cryptographie (CCoE) pour piloter l'inventaire des actifs (CBOM) et suivre les indicateurs de risque clés (KRI).
+4.  **Accélération par l'IA :** Utilisation de l'Intelligence Artificielle comme levier d'inventaire automatisé et de restructuration de code, sous le contrôle strict du principe **Human-in-the-loop (HITL)**.
+
+---
+
+## 👤 Author / Auteur
+
+*   **Antoine GOETSCHY** - Cybersecurity Expert / Expert Cybersécurité
+*   *Publication Date / Date de publication :* June 2026 / Juin 2026
+
+---
+*Feel free to open an issue or contact me to discuss implementation strategies or share feedback on this framework.*
